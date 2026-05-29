@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*.pt
+*.pth
+.DS_Store
+venv/
+logs/
+wandb/
+runs/
+checkpoints/
